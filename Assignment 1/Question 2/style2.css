@@ -1,0 +1,51 @@
+body {
+    font-family: Arial;
+    background: #b88686;
+}
+
+.container {
+    width: 900px;
+    margin: auto;
+    background: white;
+}
+
+/* Header */
+.header {
+    background: #e7ece9;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+}
+
+/* Layout */
+.main {
+    display: flex;
+}
+
+/* Left */
+.left {
+    width: 65%;
+    padding: 20px;
+}
+
+/* Right */
+.right {
+    width: 35%;
+    background: #925454;
+    padding: 20px;
+}
+
+/* Profile Image */
+.right img {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+/* Orange headings */
+.orange {
+    color: #a600c7;
+}
+
+/* List */
+ul {
+    margin-left: 20px;
+}

@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+body {
+    background-color: #c8e2e6;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.form-container {
+    background-color: #ebeaee;
+    width: 850px;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+h1, .section-title {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 28px;
+}
+
+h1 span, .section-title span {
+    color: #439687; /* The teal color from image */
+}
+
+header p {
+    font-size: 12px;
+    max-width: 400px;
+    color: #666;
+}
+
+.header-right label {
+    font-size: 11px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Layout Utilities */
+.section-divider {
+    border: none;
+    border-top: 2px solid #439687;
+    width: 40px;
+    margin: 15px 0;
+}
+
+.section-title {
+    font-size: 16px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #439687;
+    display: inline-block;
+    padding-bottom: 2px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Input Fields */
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.input-group label {
+    font-size: 12px;
+    font-weight: bold;
+    width: 120px;
+    flex-shrink: 0;
+}
+
+input[type="text"], input[type="email"] {
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 5px;
+    height: 25px;
+    background-color: #f9f9f9;
+}
+
+.date-boxes input {
+    width: 40px;
+    text-align: center;
+}
+
+.checkbox-group {
+    font-size: 12px;
+}
+
+/* Footer / Signatures */
+footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-left p {
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.signature-area {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.sig-box {
+    text-align: center;
+}
+
+.sig-box .line {
+    border-top: 1px solid #333;
+    width: 150px;
+    margin-bottom: 5px;
+}
+
+.sig-box p {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.thank-you {
+    text-align: right;
+}
+
+.thank-you h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.thank-you p {
+    font-size: 10px;
+    max-width: 250px;
+    float: right;
+}

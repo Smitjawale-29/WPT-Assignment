@@ -1,0 +1,123 @@
+Assignment 1
+
+1) Block Element 
+ Take full width
+ Start on a new line
+ 
+ Example: <p>paragraph</p><p>paragraph1</p><p>paragraph2</p>
+2) Inline Elements
+  Take only needed space
+  Stay in the same line
+  
+  Example: <span>Hello</span><span>Hello2</span><span>Hello3</span>
+  
+3)HTML Div
+  <div> is a container 
+  Used to group elements
+  
+  Example:
+  <div>
+    <h1>Title</h1>
+    <p>This is inside div</p>
+  </div>
+  
+4) HTML Classes
+   Used to apply same style to many elements
+   
+   HTML:
+   <p class="text">Hello</p>
+   <p class="text">World</p>
+   
+   CSS:
+   .text {
+    color: red;
+}
+   
+5) HTML ID
+ Used for unique element
+ Only one element per id
+ 
+ HTML:
+ <p id="heading">Hello</p>
+ 
+ CSS:
+ #heading {
+    color: blue;
+}
+
+6) HTML Filepaths
+
+✅ Same folder
+<img src="image.jpg">
+✅ Inside folder
+<img src="images/photo.jpg">
+✅ Outside folder
+<img src="../photo.jpg">
+
+7) HTML Head
+   Contains title, CSS, meta info
+   
+   Example:
+   <head>
+    <title>My Page</title>
+   </head>
+   
+8)  HTML Layout
+    Used to structure page:
+	<header></header>
+    <nav></nav>
+    <section></section>
+    <footer></footer>
+	
+9) HTML Responsive
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+10) HTML Semantics 
+ Meaningful tags
+<header></header>
+<article></article>
+<footer></footer>
+
+11) HTML Forms
+
+  Used to take user input
+  <form>
+    <input type="text">
+    <button>Submit</button>
+  </form>
+
+12) HTML Form Attributes
+    <form action="submit.php" method="post">
+	
+	action → where data goes
+    method → GET or POST
+	
+13) HTML Form Elements
+
+<input>
+<textarea></textarea>
+<select></select>
+<button></button>
+
+14) HTML Input Types
+
+<input type="text">
+<input type="password">
+<input type="email">
+<input type="number">
+<input type="date">
+
+15. HTML Input Attributes
+
+<input type="text" placeholder="Enter name" required>
+
+placeholder
+required
+readonly
+disabled
+
+16. Input Form Attributes
+
+<input type="text" name="username" value="Smit">
+name → used in backend
+value → default value

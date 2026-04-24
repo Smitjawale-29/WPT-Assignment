@@ -1,0 +1,32 @@
+body {
+    background-color: #151796;
+    font-family: Times New Roman;
+}
+
+.container {
+    width: 750px;
+    margin: 10px auto;
+    background: rgb(234, 238, 232);
+    padding: 15px;
+}
+
+/* Grey Section Bars */
+.bar {
+    background: #beaeae;
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    margin-top: 15px;
+}
+
+/* Skills Two Column */
+.skills {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Declaration */
+.declaration {
+    margin-top: 20px;
+    font-size: 14px;
+}

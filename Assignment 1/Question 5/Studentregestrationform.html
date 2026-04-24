@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="form-container">
+    <div class="form-header">
+        <h2>STUDENT REGISTRATION FORM</h2>
+    </div>
+
+    <form>
+        <table class="main-table">
+            <tr>
+                <td class="label">FIRST NAME</td>
+                <td><input type="text"> <span class="hint">(max 30 characters a-z and A-Z)</span></td>
+            </tr>
+            <tr>
+                <td class="label">LAST NAME</td>
+                <td><input type="text"> <span class="hint">(max 30 characters a-z and A-Z)</span></td>
+            </tr>
+            <tr>
+                <td class="label">DATE OF BIRTH</td>
+                <td>
+                    Day: <select><option></option></select>
+                    Month: <select><option></option></select>
+                    Year: <select><option></option></select>
+                </td>
+            </tr>
+            <tr>
+                <td class="label">EMAIL ID</td>
+                <td><input type="email"></td>
+            </tr>
+            <tr>
+                <td class="label">MOBILE NUMBER</td>
+                <td><input type="text"> <span class="hint">(10 digit number)</span></td>
+            </tr>
+            <tr>
+                <td class="label">GENDER</td>
+                <td>
+                    Male <input type="radio" name="gender"> 
+                    Female <input type="radio" name="gender">
+                </td>
+            </tr>
+            <tr>
+                <td class="label">ADDRESS</td>
+                <td><textarea rows="4"></textarea></td>
+            </tr>
+            <tr>
+                <td class="label">CITY</td>
+                <td><input type="text"> <span class="hint">(max 30 characters a-z and A-Z)</span></td>
+            </tr>
+            <tr>
+                <td class="label">PIN CODE</td>
+                <td><input type="text"> <span class="hint">(6 digit number)</span></td>
+            </tr>
+            <tr>
+                <td class="label">STATE</td>
+                <td><input type="text"> <span class="hint">(max 30 characters a-z and A-Z)</span></td>
+            </tr>
+            <tr>
+                <td class="label">COUNTRY</td>
+                <td><input type="text" value="India"></td>
+            </tr>
+            <tr>
+                <td class="label">HOBBIES</td>
+                <td>
+                    Drawing <input type="checkbox"> 
+                    Singing <input type="checkbox"> 
+                    Dancing <input type="checkbox"> 
+                    Sketching <input type="checkbox"><br>
+                    Others <input type="checkbox"> <input type="text" class="short-input">
+                </td>
+            </tr>
+            <tr>
+                <td class="label">QUALIFICATION</td>
+                <td>
+                    <table class="qual-table">
+                        <thead>
+                            <tr>
+                                <th>Sl.No. Examination</th>
+                                <th>Board</th>
+                                <th>Percentage</th>
+                                <th>Year of Passing</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1 Class X</td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                            </tr>
+                            <tr>
+                                <td>2 Class XII</td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                            </tr>
+                            <tr>
+                                <td>3 Graduation</td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                            </tr>
+                            <tr>
+                                <td>4 Masters</td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                                <td><input type="text"></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td class="sub-hint">(10 char max)</td>
+                                <td class="sub-hint">(upto 2 decimal)</td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td class="label">COURSES<br>APPLIED FOR</td>
+                <td>
+                    BCA <input type="radio" name="course">
+                    B.Com <input type="radio" name="course">
+                    B.Sc <input type="radio" name="course">
+                    B.A <input type="radio" name="course">
+                </td>
+            </tr>
+        </table>
+
+        <div class="footer-buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-card {
+    display: flex;
+    width: 850px;
+    height: 550px;
+    background: white;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+
+.sidebar {
+    flex: 1;
+    background-color: #4169e1; 
+    color: white;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 { font-size: 24px; margin-bottom: 5px; }
+.title-underline { width: 40px; border: 1px solid rgba(255,255,255,0.3); margin-bottom: 30px; }
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.info-item i { font-size: 14px; margin-top: 5px; opacity: 0.8; }
+.info-item label { display: block; font-size: 12px; opacity: 0.7; }
+.info-item p { font-size: 14px; margin-top: 2px; }
+
+
+.shape-pink {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 250px;
+    background: #f8a5c2; 
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    z-index: 1;
+}
+
+.shape-blue {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background: #4cc9f0;
+    clip-path: polygon(0 0, 60% 100%, 0 100%);
+    z-index: 2;
+}
+
+.social-icons {
+    margin-top: auto;
+    z-index: 3;
+    display: flex;
+    gap: 20px;
+}
+
+
+.form-container {
+    flex: 2;
+    padding: 50px;
+}
+
+.form-container h2 { margin-bottom: 10px; color: #333; }
+.form-underline { width: 50px; border: 1.5px solid #eee; margin-bottom: 30px; }
+
+.input-group {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ddd;
+}
+
+.input-group.error {
+    border-bottom-color: #ff7675;
+}
+
+.input-group label {
+    display: block;
+    font-size: 11px;
+    color: #999;
+    padding-bottom: 5px;
+}
+
+.input-group input, .input-group textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 5px 0 10px 0;
+    font-size: 15px;
+    background: transparent;
+}
+
+textarea { height: 60px; resize: none; }
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #4834d4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
