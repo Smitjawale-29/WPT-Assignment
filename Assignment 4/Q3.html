@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulated Network Request</title>
+</head>
+<body>
+
+    <h2>Fetch Data Simulation</h2>
+
+    <button onclick="runProgram()">Fetch Data</button>
+
+    <p id="status"></p>
+
+    <script>
+        // Function to simulate network request
+        function fetchData(url, callback) {
+            document.getElementById("status").innerHTML = "Fetching data from " + url + "...";
+
+            // Simulate delay (2 seconds)
+            setTimeout(function() {
+                let response = "Data received from " + url;
+
+                // Call the callback with response
+                callback(response);
+            }, 2000);
+        }
+
+        // Function to run on button click
+        function runProgram() {
+            fetchData("https://example.com/api", function(response) {
+
+                // Log response in console
+                console.log(response);
+
+                // Show on browser
+                document.getElementById("status").innerHTML = response;
+            });
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>forEachElement Callback Example</title>
+</head>
+<body>
+
+    <h2>forEachElement Demo</h2>
+
+    <button onclick="runProgram()">Run Program</button>
+
+    <p id="output"></p>
+
+    <script>
+        // Function that accepts array and callback
+        function forEachElement(arr, callback) {
+            for (let i = 0; i < arr.length; i++) {
+                callback(arr[i], i); // pass element and index
+            }
+        }
+
+        function runProgram() {
+            let numbers = [1, 2, 3, 4, 5];
+            let resultText = "";
+
+            // Passing anonymous function as callback
+            forEachElement(numbers, function(element, index) {
+                let result = element * 2;
+
+                // log in console
+                console.log("Index: " + index + ", Value: " + result);
+
+                // show on browser
+                resultText += "Index: " + index + ", Value: " + result + "<br>";
+            });
+
+            document.getElementById("output").innerHTML = resultText;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Callback Chaining Example</title>
+</head>
+<body>
+
+    <h2>Fetch & Process Data (Callback Chaining)</h2>
+
+    <button onclick="runProgram()">Run Program</button>
+
+    <p id="status"></p>
+
+    <script>
+        // Function from Exercise 4 (with error handling)
+        function fetchData(url, callback) {
+            document.getElementById("status").innerHTML = "Fetching data...";
+
+            setTimeout(function() {
+                let isError = Math.random() < 0.5;
+
+                if (isError) {
+                    callback("Error: Failed to fetch data", null);
+                } else {
+                    let response = "data from " + url;
+                    callback(null, response);
+                }
+            }, 2000);
+        }
+
+        // Function to process data
+        function processData(data, callback) {
+            document.getElementById("status").innerHTML = "Processing data...";
+
+            setTimeout(function() {
+                let processed = data.toUpperCase() + " [PROCESSED]";
+                callback(processed);
+            }, 1500);
+        }
+
+        // Main execution (nested callbacks)
+        function runProgram() {
+            fetchData("https://example.com/api", function(error, response) {
+
+                if (error) {
+                    console.error(error);
+                    document.getElementById("status").innerHTML = error;
+                } else {
+                    console.log("Fetched:", response);
+
+                    // Nested callback (chaining)
+                    processData(response, function(result) {
+                        console.log("Processed:", result);
+                        document.getElementById("status").innerHTML = result;
+                    });
+                }
+
+            });
+        }
+    </script>
+
+</body>
+</html>

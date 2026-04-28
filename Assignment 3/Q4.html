@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Highlight Bold Words</title>
+</head>
+<body>
+
+    <p>
+        We have just started this section for the users 
+        (<b>Beginner</b> to <b>Intermediate</b>) who want to work with 
+        various <b>JavaScript</b> problems and write scripts online 
+        to test their <b>JavaScript</b> skill.
+    </p>
+
+    <a href="#" 
+       onmouseover="highlightBold()" 
+       onmouseout="removeHighlight()"
+       style="color: blue;">
+       Hover over this link
+    </a>
+
+    <script>
+        function highlightBold() {
+            let boldWords = document.getElementsByTagName("b");
+
+            for (let i = 0; i < boldWords.length; i++) {
+                boldWords[i].style.color = "red";
+                boldWords[i].style.backgroundColor = "yellow";
+            }
+        }
+
+        function removeHighlight() {
+            let boldWords = document.getElementsByTagName("b");
+
+            for (let i = 0; i < boldWords.length; i++) {
+                boldWords[i].style.color = "black";
+                boldWords[i].style.backgroundColor = "transparent";
+            }
+        }
+    </script>
+
+</body>
+</html>

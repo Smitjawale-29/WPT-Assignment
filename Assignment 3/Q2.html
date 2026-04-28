@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Data Display</title>
+</head>
+<body>
+
+    <h2>User Form</h2>
+
+    <form onsubmit="displayData(event)">
+        First Name: <input type="text" id="fname"><br><br>
+        Last Name: <input type="text" id="lname"><br><br>
+        Contact No: <input type="text" id="contact"><br><br>
+        Email ID: <input type="email" id="email"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>Entered Data:</h3>
+    <p id="result"></p>
+
+    <script>
+        function displayData(event) {
+            event.preventDefault(); // prevent page reload
+
+            // Get values from form
+            let fname = document.getElementById("fname").value;
+            let lname = document.getElementById("lname").value;
+            let contact = document.getElementById("contact").value;
+            let email = document.getElementById("email").value;
+
+            // Display values on browser
+            document.getElementById("result").innerHTML =
+                "First Name: " + fname + "<br>" +
+                "Last Name: " + lname + "<br>" +
+                "Contact No: " + contact + "<br>" +
+                "Email ID: " + email;
+        }
+    </script>
+
+</body>
+</html>

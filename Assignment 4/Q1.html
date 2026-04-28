@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Callback Function Example</title>
+</head>
+<body>
+
+    <h2>Callback Function Demo</h2>
+
+    <button onclick="runProgram()">Run Program</button>
+
+    <p id="output"></p>
+
+    <script>
+        // Callback function
+        function toUpperCase(str) {
+            return str.toUpperCase();
+        }
+
+        // Main function
+        function processData(input, callback) {
+            return callback(input);
+        }
+
+        // Function to execute on button click
+        function runProgram() {
+            let inputString = "hello world";
+
+            let result = processData(inputString, toUpperCase);
+
+            // Display result on browser
+            document.getElementById("output").innerHTML =
+                "Original: " + inputString + "<br>" +
+                "Processed: " + result;
+
+            // Also log in console
+            console.log(result);
+        }
+    </script>
+
+</body>
+</html>

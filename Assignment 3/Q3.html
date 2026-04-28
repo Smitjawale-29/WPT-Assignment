@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Remove Dropdown Item</title>
+</head>
+<body>
+
+    <h2>Dropdown List</h2>
+
+    <select id="myList">
+        <option>Apple</option>
+        <option>Banana</option>
+        <option>Mango</option>
+        <option>Orange</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="removeItem()">Remove Selected Item</button>
+
+    <script>
+        function removeItem() {
+            let list = document.getElementById("myList");
+
+            // Remove selected option
+            list.remove(list.selectedIndex);
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fetch Data with Error Handling</title>
+</head>
+<body>
+
+    <h2>Fetch Data (With Error Handling)</h2>
+
+    <button onclick="runProgram()">Fetch Data</button>
+
+    <p id="status"></p>
+
+    <script>
+        // Modified function with error handling
+        function fetchData(url, callback) {
+            document.getElementById("status").innerHTML = "Fetching data from " + url + "...";
+
+            setTimeout(function() {
+                // Simulate success or error randomly
+                let isError = Math.random() < 0.5;
+
+                if (isError) {
+                    callback("Error: Failed to fetch data", null);
+                } else {
+                    let response = "Data received from " + url;
+                    callback(null, response);
+                }
+            }, 2000);
+        }
+
+        function runProgram() {
+            fetchData("https://example.com/api", function(error, response) {
+
+                if (error) {
+                    // Handle error
+                    console.error(error);
+                    document.getElementById("status").innerHTML = error;
+                } else {
+                    // Handle success
+                    console.log(response);
+                    document.getElementById("status").innerHTML = response;
+                }
+
+            });
+        }
+    </script>
+
+</body>
+</html>
